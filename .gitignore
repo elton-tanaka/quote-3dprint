@@ -1,0 +1,8 @@
+# Binaries
+quote-3dprint
+*.exe
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
